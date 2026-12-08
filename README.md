@@ -118,7 +118,7 @@ The notebooks provide code examples for discovering the key stages of a RAG work
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ludovicmoncla/GI-5-S1-EC-DSC_RAG/blob/main/notebooks/3_vector_db.ipynb) ;
 - [building an evaluation set and computing RAG metrics](./notebooks/4_evaluation.ipynb); and
 - generating answers with either [LM Studio](./notebooks/5_generation_llm_lmstudio.ipynb) or [Gemini and Gemma](./notebooks/5_generation_llm_gemini.ipynb) - 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/ludovicmoncla/GI-5-S1-EC-DSC_RAG/blob/main/notebooks/5_generation_llm_gemini.ipynb) .
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ludovicmoncla/GI-5-S1-EC-DSC_RAG/blob/main/notebooks/5_generation_llm_gemini.ipynb) .
 
 
 These notebooks are starting points, not a complete pipeline or a solution to submit. Run the examples, inspect and modify the code, and make sure you understand the role of each step. Then use the relevant ideas to design and implement your own end-to-end RAG pipeline. You may organize your implementation in one or more notebooks, Python modules, or a combination of both.
